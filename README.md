@@ -2,6 +2,9 @@
 Consistent, up-to-date Turkish localization (Turkish.lngx) for KeePass 2.x with UI layout and terminology fixes.
 # KeePass Türkçe Dil Paketi (Turkish Localization for KeePass)
 
+![Target Version](https://img.shields.io/badge/KeePass-v2.62-blue)
+![Language](https://img.shields.io/badge/Language-Turkish-red)
+
 [KeePass Password Safe](https://keepass.info/) (2.x) için hazırlanmış; terim birliği sağlanmış, güncel sürümlerle tam uyumlu ve arayüz taşmaları giderilmiş gelişmiş Türkçe çeviri dosyasıdır.
 
 ---
